@@ -1,10 +1,10 @@
 ---
-import copy from "../../content/copy/index-text.json";
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Hero from '../components/sections/Hero.astro';
+import Pictures from '../components/sections/Pictures.astro';
 import Features from '../components/sections/Features.astro';
 import Pricing from '../components/sections/Pricing.astro';
 import Faq from '../components/sections/Faq.astro';
@@ -17,11 +17,12 @@ const notes = await getCollection('notes');
   <Header />
   <main>
     <Hero />
+    <Pictures />
     <Features />
     <Pricing />
     <Faq />
     <section>
-      <h2>{copy.notesHeading}</h2>
+      <h2>Latest notes</h2>
       <ul>
         {notes.map((note) => (
           <li>

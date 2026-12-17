@@ -1,10 +1,9 @@
 ---
-import copy from "../../content/copy/header-text.json";
 import { navLinks } from '../data/nav';
 ---
 
 <header>
-  <a href="/">{copy.brand}</a>
+  <a href="/">sitehand probe</a>
   <nav>
     {navLinks.map((link) => <a href={link.href}>{link.label}</a>)}
   </nav>
